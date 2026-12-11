@@ -18,7 +18,7 @@ export default function Projects() {
       className="mb-28 max-w-[53rem] scroll-mt-28 sm:mb-40"
     >
       <SectionHeading>My projects</SectionHeading>
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projectsData.map((project, index) => (
           <motion.article
             key={project.title}

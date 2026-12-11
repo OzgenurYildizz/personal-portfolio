@@ -129,12 +129,4 @@ export const projectsData = [
     github: "",
     live: "https://votext.app",
   },
-  {
-    title: "Mia DataTable",
-    description:
-      "A product data table that loads data from a REST API with server-side pagination kept in the URL, page-size controls and live search, built with PrimeReact components.",
-    tags: ["Next.js", "React", "PrimeReact", "Tailwind CSS"],
-    github: "https://github.com/OzgenurYildizz/mia-dataTable",
-    live: "",
-  },
 ] as const;
