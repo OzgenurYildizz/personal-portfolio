@@ -27,8 +27,8 @@ export default function Intro() {  /*component names should be start with upper-
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}>
         <h1 className="font-serif font-bold tracking-wide text-4xl sm:text-6xl">Ozgenur Yildiz</h1>
-        <p className="mt-3 text-xs sm:text-lg">Hello, I'am a 4th year computer engineering student.
-          <br></br>My focus is <span className="font-bold">front-end</span> development
+        <p className="mt-3 text-xs sm:text-lg">Hello, I'm a <span className="font-bold">Frontend Developer &amp; UI/UX Designer</span>.
+          <br></br>I build user-friendly web apps with Angular, React and TypeScript.
         </p>
         <hr className="mt-3 w-[20rem] sm:w-auto" />
       </motion.div>
@@ -70,7 +70,7 @@ export default function Intro() {  /*component names should be start with upper-
             <a
               className="bg-violet-100 p-3 sm:p-5 text-indigo-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer dark:bg-white/10 dark:text-slate-100"
               href="mailto:yildiz.ozgenur@hotmail.com"
-              target="_blank"
+              aria-label="Email"
             >
               <HiMail />
             </a>
@@ -80,6 +80,8 @@ export default function Intro() {  /*component names should be start with upper-
               className="bg-violet-100 p-3 sm:p-5 text-indigo-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer dark:bg-white/10 dark:text-slate-100"
               href="https://www.linkedin.com/in/ozgenuryildiz/"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
             >
               <BsLinkedin />
             </a>
@@ -89,6 +91,8 @@ export default function Intro() {  /*component names should be start with upper-
               className="bg-violet-100 p-3 sm:p-5 text-indigo-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer dark:bg-white/10 dark:text-slate-100"
               href="https://github.com/OzgenurYildizz"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
             >
               <FaGithubSquare />
             </a>

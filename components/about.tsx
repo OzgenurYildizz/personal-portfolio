@@ -49,12 +49,11 @@ export default function About() {
 
       </div>
       <p className="my-6">
-        I am a highly motivated web developer with good knowledge of <span className="font-bold">front-end</span> techniques.
-        <span className="italic">My favorite part of programming</span> is the
-        problem-solving aspect. I <span className="underline">love</span> the
-        feeling of finally figuring out a solution to a problem.
-        <span className="italic"> In addition,</span> I find great joy in creating user-friendly and aesthetically pleasing <span className="font-bold">UI/UX</span> designs.
-        I am currently looking for a{" "} <span className="font-medium">full-time position</span> as a software developer.
+        I am a computer engineer working as a <span className="font-bold">Frontend Developer &amp; UI/UX Designer</span> at SOSMART Technology,
+        where I build and design MiaMED, a hospital information management system with 50+ modules, using
+        Angular, TypeScript and PrimeNG. <span className="italic">My favorite part of programming</span> is the
+        problem-solving aspect, and I enjoy turning Figma designs into user-friendly, consistent interfaces.
+        I am open to new <span className="font-medium">frontend developer</span> opportunities.
       </p>
       <p className="mb-8">
         <span className="italic">When I'm not coding</span>, exploring my creative side through activities like drawing and diving into the captivating world of books.
@@ -68,14 +67,9 @@ export default function About() {
               <strong className="text-gray-400 inline-block mr-3">Fullname:</strong>
               <span className="italic">Özgenur Yıldız</span>
             </li>
-            <li className="mr-4">
-              <strong className="text-gray-400 inline-block mr-3">Birth Date:</strong>
-              <span className="italic">October 1, 2001</span>
-            </li>
-
             <li className="mr-6">
               <strong className="text-gray-400 inline-block mr-3">Location:</strong>
-              <span className="italic">Istanbul/ Turkey</span>
+              <span className="italic">Ankara / Turkey</span>
             </li>
             <li className="ml-[2.5rem]">
               <strong className="text-gray-400 inline-block mr-3">Email:</strong>
@@ -89,11 +83,7 @@ export default function About() {
           <ul>
             <li>
               <strong>Istanbul Sabahattin Zaim University</strong><br></br>
-              <p className="text-gray-400 inline-block mr-6 ">Bachelor Degree<span className="italic"> | 2020-2024</span></p>
-            </li>
-            <li>
-              <strong>Sanliurfa Yukselis College</strong><br></br>
-              <p className="text-gray-400 inline-block mr-6">High School Degree <span className="italic"> | 2017-2019</span></p>
+              <p className="text-gray-400 inline-block mr-6 ">B.Sc. Computer Engineering<span className="italic"> | 2020-2024</span></p>
             </li>
           </ul>
         </div>
