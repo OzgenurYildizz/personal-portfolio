@@ -36,7 +36,7 @@ export default function Skills() {
     >
       <SectionHeading>My skills</SectionHeading>
       <div className="flex flex-wrap justify-center gap-4 text-lg text-gray-800 ">
-        {skillsData.map((skill) => (
+        {skillsData.map((skill, index) => (
           <React.Fragment key={skill.id}>
           <div className="group relative flex cursor-pointer">
           <motion.div
@@ -48,7 +48,7 @@ export default function Skills() {
             viewport={{ /*sadece bir kere */
               once: true,
             }}
-            custom={skill.id}
+            custom={index}
             whileHover={hoverStyles}
           >
               {React.cloneElement(skill.icon, {

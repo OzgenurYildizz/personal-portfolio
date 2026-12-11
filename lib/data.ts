@@ -4,7 +4,7 @@ import React from "react";
 import { FaReact, FaHtml5, FaCss3Alt, FaBootstrap, FaGithub, FaAngular, FaSass } from "react-icons/fa";
 import { RiJavascriptFill } from "react-icons/ri";
 import { TbBrandNextjs } from "react-icons/tb";
-import { SiTypescript, SiTailwindcss } from "react-icons/si";
+import { SiTypescript, SiTailwindcss, SiReactivex, SiJest, SiJasmine, SiAzuredevops, SiSwagger } from "react-icons/si";
 import { CgFigma } from "react-icons/cg";
 
 import { MdOutlineDeveloperMode } from "react-icons/md";
@@ -46,6 +46,7 @@ export const skillsData = [
   { id: 3, title: "JavaScript", icon: React.createElement(RiJavascriptFill, { color: "#F0DC4E" }) },
   { id: 4, title: "React", icon: React.createElement(FaReact, { color: "#68DAF8" }) },
   { id: 5, title: "Next.js", icon: React.createElement(TbBrandNextjs, { color: "#000000" }) },
+  { id: 14, title: "RxJS", icon: React.createElement(SiReactivex, { color: "#B7178C" }) },
   { id: 6, title: "HTML", icon: React.createElement(FaHtml5, { color: "#ED5D29" }) },
   { id: 7, title: "CSS", icon: React.createElement(FaCss3Alt, { color: "#1572B7" }) },
   { id: 8, title: "SCSS", icon: React.createElement(FaSass, { color: "#CD6799" }) },
@@ -53,6 +54,10 @@ export const skillsData = [
   { id: 10, title: "Bootstrap", icon: React.createElement(FaBootstrap, { color: "#7811F2" }) },
   { id: 11, title: "Figma", icon: React.createElement(CgFigma, { color: "#B056F7" }) },
   { id: 12, title: "Git", icon: React.createElement(FaGithub, { color: "#1A1818" }) },
+  { id: 15, title: "Azure DevOps (CI)", icon: React.createElement(SiAzuredevops, { color: "#0078D7" }) },
+  { id: 16, title: "Jest", icon: React.createElement(SiJest, { color: "#C21325" }) },
+  { id: 17, title: "Jasmine", icon: React.createElement(SiJasmine, { color: "#8A4182" }) },
+  { id: 18, title: "Swagger", icon: React.createElement(SiSwagger, { color: "#85EA2D" }) },
 ] as const;
 
 
@@ -128,13 +133,5 @@ export const projectsData = [
     tags: ["Swift", "iOS", "Freelance"],
     github: "",
     live: "https://votext.app",
-  },
-  {
-    title: "Mia DataTable",
-    description:
-      "A product data table that loads data from a REST API with server-side pagination kept in the URL, page-size controls and live search, built with PrimeReact components.",
-    tags: ["Next.js", "React", "PrimeReact", "Tailwind CSS"],
-    github: "https://github.com/OzgenurYildizz/mia-dataTable",
-    live: "",
   },
 ] as const;
