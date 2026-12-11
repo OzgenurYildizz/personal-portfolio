@@ -1,7 +1,7 @@
 import React from "react";
 
 /*icons */
-import { FaReact, FaHtml5, FaCss3Alt, FaBootstrap, FaGithub, FaJava, FaAngular, FaSass } from "react-icons/fa";
+import { FaReact, FaHtml5, FaCss3Alt, FaBootstrap, FaGithub, FaAngular, FaSass } from "react-icons/fa";
 import { RiJavascriptFill } from "react-icons/ri";
 import { TbBrandNextjs } from "react-icons/tb";
 import { SiTypescript, SiTailwindcss } from "react-icons/si";
@@ -53,89 +53,88 @@ export const skillsData = [
   { id: 10, title: "Bootstrap", icon: React.createElement(FaBootstrap, { color: "#7811F2" }) },
   { id: 11, title: "Figma", icon: React.createElement(CgFigma, { color: "#B056F7" }) },
   { id: 12, title: "Git", icon: React.createElement(FaGithub, { color: "#1A1818" }) },
-  { id: 13, title: "Java", icon: React.createElement(FaJava, { color: "#E84135" }) },
 ] as const;
 
 
 export const experiencesData = [
   {
-    title: "Frontend Developer & UI/UX Designer",
+    title: "Software Engineer (Frontend & UI/UX)",
     company: "SOSMART Technology",
     link: "",
     description:
-      "Develop and maintain front-end features of MiaMED, a web-based hospital information management system with 50+ clinical and administrative modules, using Angular, TypeScript, PrimeNG and Bootstrap. Design screens and user flows in Figma, build reusable components from the shared UI library, connect screens to REST APIs through Swagger-generated TypeScript clients and support a multilingual interface (5 languages) with ngx-translate. Work in an Agile team with Git and Azure DevOps.",
+      "Develop the front end of MiaMED, a hospital information system used in 9 hospitals, with Angular 20, TypeScript, RxJS, PrimeNG and SCSS, contributing to 45 of its 57 modules. Turn requirements into Figma designs and pixel-perfect, responsive screens; built integration screens for national health systems (E-Nabız, Medula); created 250+ reusable components and API services. Took part in the migration to modern Angular (standalone components, Signals, OnPush) and implemented a five-language interface with right-to-left support for Arabic.",
     icon: React.createElement(FaAngular),
-    date: "September 2024 - Present (Intern: Sep 2023 - Jul 2024)",
+    date: "September 2024 - Present (Frontend Intern: Sep 2023 - Jul 2024)",
   },
   {
-    title: "Freelance Frontend Developer & UI/UX Designer",
+    title: "Full Stack Developer (Freelance)",
     company: "Pro WhatsApp",
     link: "",
     description:
-      "Designed the interface and user flows of a bulk messaging tool that lets small businesses send regular WhatsApp messages to large customer lists, and built front-end screens for managing customer lists and scheduled messages.",
+      "Designed in Figma and built end to end with React a bulk WhatsApp messaging tool for small businesses. Worked directly with clients to gather requirements, demo progress and turn their feedback into new features.",
     icon: React.createElement(BsChatDots),
-    date: "May - August 2023",
+    date: "October 2022 - September 2023",
   },
   {
-    title: "Computer Engineering Intern",
-    company: "Deka Electronic",
+    title: "Web Development Intern",
+    company: "Deka Elektronik",
     link: "https://www.dekaelectronic.com/tr/",
     description:
-      "Built practice web applications with Angular and React to learn component-based front-end development, and turned UI designs into responsive pages with HTML, CSS and JavaScript.",
+      "Built Angular and React applications and turned UI designs into responsive pages.",
     icon: React.createElement(CgIfDesign),
     date: "August - September 2023",
   },
   {
-    title: "Frontend Development Intern",
-    company: "Turkish Technic | TCI Aircraft Interiors",
+    title: "Web Development Intern",
+    company: "TCI Cabin Interior (Turkish Technic)",
     link: "https://turkishtechnic.com/",
     description:
-      "Learned UI/UX fundamentals and designed practice screens and prototypes in Figma, then built them as working pages with HTML, CSS and JavaScript.",
+      "Supported UI development for the tablets used in passenger seats: designed prototypes in Figma and built React screens with Bootstrap, connected to backend APIs.",
     icon: React.createElement(FaComputer),
-    date: "January - April 2023",
+    date: "January - March 2023",
   },
   {
-    title: "Web Development Intern",
+    title: "Software Development Intern",
     company: "Mezopotamya Living Lab",
     link: "https://www.mezopotamyall.com/",
     description:
-      "Designed wireframes and UI mockups in Figma, used Photoshop for basic image editing and built simple web pages based on these designs.",
+      "Built web pages with HTML, CSS and JavaScript fundamentals, based on wireframes and UI mockups designed in Figma.",
     icon: React.createElement(MdOutlineDeveloperMode),
-    date: "August - October 2022",
+    date: "June - September 2022",
   },
 ] as const;
 
 export const projectsData = [
   {
-    title: "Personal Portfolio",
+    title: "Talksy",
     description:
-      "This website. A responsive single-page portfolio with dark mode, scroll-based navigation, animations and a working contact form that sends email through a Next.js Server Action.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Resend"],
-    github: "https://github.com/OzgenurYildizz/personal-portfolio",
-    live: "https://personal-portfolio-nu-woad.vercel.app/",
+      "AI phone and messaging assistant for businesses. Supported Angular front-end development as a freelancer.",
+    tags: ["Angular", "TypeScript", "Freelance"],
+    github: "",
+    live: "https://talksyai.net",
+  },
+  {
+    title: "Foodlex",
+    description:
+      "Dietitian platform for managing client records and meal plans. Supported Next.js front-end development as a freelancer.",
+    tags: ["Next.js", "React", "Freelance"],
+    github: "",
+    live: "https://foodlex.co",
+  },
+  {
+    title: "VoText",
+    description:
+      "Speech-to-text app for iPhone and iPad. Supported front-end development of the rebuilt app in Swift.",
+    tags: ["Swift", "iOS", "Freelance"],
+    github: "",
+    live: "https://votext.app",
   },
   {
     title: "Mia DataTable",
     description:
       "A product data table that loads data from a REST API with server-side pagination kept in the URL, page-size controls and live search, built with PrimeReact components.",
-    tags: ["Next.js", "React", "PrimeReact", "Tailwind CSS", "REST API"],
+    tags: ["Next.js", "React", "PrimeReact", "Tailwind CSS"],
     github: "https://github.com/OzgenurYildizz/mia-dataTable",
-    live: "",
-  },
-  {
-    title: "Bird",
-    description:
-      "A 2D arcade game made in Unity: tap to fly through randomly spawned obstacles, with scoring, game-over logic, moving clouds and a sound on/off toggle.",
-    tags: ["Unity", "C#", "Game Development"],
-    github: "https://github.com/OzgenurYildizz/Bird",
-    live: "",
-  },
-  {
-    title: "Bank Application",
-    description:
-      "A desktop banking app with user login, deposit and withdrawal, EFT transfers with receipts, and a currency and gold exchange screen.",
-    tags: ["Java", "Swing", "OOP"],
-    github: "https://github.com/OzgenurYildizz/BankApplication",
     live: "",
   },
 ] as const;

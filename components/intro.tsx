@@ -27,7 +27,7 @@ export default function Intro() {  /*component names should be start with upper-
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}>
         <h1 className="font-serif font-bold tracking-wide text-4xl sm:text-6xl">Ozgenur Yildiz</h1>
-        <p className="mt-3 text-xs sm:text-lg">Hello, I'm a <span className="font-bold">Frontend Developer &amp; UI/UX Designer</span>.
+        <p className="mt-3 text-xs sm:text-lg">Hello, I'm a <span className="font-bold">Frontend Software Engineer</span> with UI/UX design skills.
           <br></br>I build user-friendly web apps with Angular, React and TypeScript.
         </p>
         <hr className="mt-3 w-[20rem] sm:w-auto" />

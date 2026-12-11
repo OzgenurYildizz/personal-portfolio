@@ -45,14 +45,16 @@ export default function Projects() {
               ))}
             </ul>
             <div className="mt-5 flex gap-4 text-sm font-medium">
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1 hover:text-indigo-600 transition"
-              >
-                <FaGithub /> Code
-              </a>
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 hover:text-indigo-600 transition"
+                >
+                  <FaGithub /> Code
+                </a>
+              )}
               {project.live && (
                 <a
                   href={project.live}
@@ -60,7 +62,7 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-1 hover:text-indigo-600 transition"
                 >
-                  <FiExternalLink /> Live demo
+                  <FiExternalLink /> Visit site
                 </a>
               )}
             </div>

@@ -49,11 +49,11 @@ export default function About() {
 
       </div>
       <p className="my-6">
-        I am a computer engineer working as a <span className="font-bold">Frontend Developer &amp; UI/UX Designer</span> at SOSMART Technology,
-        where I build and design MiaMED, a hospital information management system with 50+ modules, using
-        Angular, TypeScript and PrimeNG. <span className="italic">My favorite part of programming</span> is the
+        I am a <span className="font-bold">Frontend Software Engineer</span> with UI/UX design skills and 3+ years of hands-on experience.
+        At SOSMART Technology I develop the Angular front end of MiaMED, a 57-module hospital information system
+        used in 9 hospitals. <span className="italic">My favorite part of programming</span> is the
         problem-solving aspect, and I enjoy turning Figma designs into user-friendly, consistent interfaces.
-        I am open to new <span className="font-medium">frontend developer</span> opportunities.
+        I am open to new <span className="font-medium">frontend</span> opportunities, including relocation to Poland.
       </p>
       <p className="mb-8">
         <span className="italic">When I'm not coding</span>, exploring my creative side through activities like drawing and diving into the captivating world of books.
