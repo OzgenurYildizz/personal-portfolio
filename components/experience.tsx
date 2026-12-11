@@ -45,7 +45,11 @@ export default function Experience() {
               }}
             >
               <h3 className="font-semibold capitalize text-indigo-500 hover:text-indigo-800">
-                <a href={item.link} target="_blank">{item.company}</a>
+                {item.link ? (
+                  <a href={item.link} target="_blank" rel="noopener noreferrer">{item.company}</a>
+                ) : (
+                  item.company
+                )}
               </h3>
               <p className="font-normal !mt-0">{item.title}</p>
               <p className="!mt-1 !font-normal text-gray-700 dark:text-white/75">

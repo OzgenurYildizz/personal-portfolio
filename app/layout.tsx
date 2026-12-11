@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin"] }); /*font from google */
 
 export const metadata = {
   title: "Ozgenur Yildiz | Personal Portfolio",
-  description: "Ozgenur Yildiz, 4th year computer engineering student.", /*arama motoru için */
+  description: "Ozgenur Yildiz, Frontend Software Engineer building web apps with Angular, React and TypeScript.", /*arama motoru için */
 };
 
 export default function RootLayout({
